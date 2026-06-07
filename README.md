@@ -6,3 +6,4 @@ I was a fan of eiktub so I decide to make a eiktub-based code website to do it b
 This will not be a commercial project!
 
 thank you FYI!
+(This is focused on the old eiktub btw)
