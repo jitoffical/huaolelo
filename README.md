@@ -7,3 +7,7 @@ This will not be a commercial project!
 
 Thank you FYI!
 (This is focused on the old eiktub btw)
+
+New projects will appear
+
+This project is semi-active because we don't really need to update that often for this but seriously thank you FYI!
