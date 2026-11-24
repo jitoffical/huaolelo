@@ -12,3 +12,5 @@ New projects will appear
 
 This project is semi-active because we don't really need to update that often for this but seriously thank you FYI!
 try now on kiwiwire.infinityfreeapp.com
+
+Reminder: This is open source
